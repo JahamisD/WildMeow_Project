@@ -1,8 +1,10 @@
+
 from django.contrib import admin
 from django.urls import path, include
-from . import views
+from management import views
 
 urlpatterns = [
-    path('addDepartment', views.add_department, name='add_department'),
-    path('scheduling', include('scheduling.urls')),
+    path('', views.index, name='index'),
+    path('management/', include('management.urls')),
+    path('scheduling/', include('scheduling.urls')),
 ]
